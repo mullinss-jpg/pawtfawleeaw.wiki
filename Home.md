@@ -1,3 +1,7 @@
-# design considerations
+## Overview
+As I have such great talent in the making of websites, I plan to design a website 
 
-I intend on creating a portfolio
+## End Users
+
+
+## Requirements
