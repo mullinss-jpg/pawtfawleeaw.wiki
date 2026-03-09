@@ -9,8 +9,8 @@ The target audience for my arguably well crafted websites are teenagers to whom 
 ### The websites must be very accessible and easy to navigate:
 * Include HREFs in places that make sense
 * Make sure the HREFs actually work
-### The websites can't be really ugly
-* Use colours the right way
+### The websites should be visually pleasing
+* Use colours consistently in them
 * Pick appealing fonts for text
 ### The websites should avoid having anything TOO offensive
 * No use of profanity or slang
@@ -20,5 +20,7 @@ The target audience for my arguably well crafted websites are teenagers to whom 
 ## Implications
 
 Aesthetics are making the websites look nice, there should be a consistently pleasing colour palette in them and such.
+
 Functionality is ensuring the websites work the way they should, HREFs must link to other pages as they should and images need to load in properly.
+
 Usability is not making the websites challenging to navigate, there can't HREFs attached to random text throughout them or anything.
