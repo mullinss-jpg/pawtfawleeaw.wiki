@@ -19,3 +19,6 @@ The target audience for my arguably well crafted websites are teenagers to whom 
 
 ## Implications
 
+Aesthetics are making the websites look nice, there should be a consistently pleasing colour palette in them and such.
+Functionality is ensuring the websites work the way they should, HREFs must link to other pages as they should and images need to load in properly.
+Usability is not making the websites challenging to navigate, there can't HREFs attached to random text throughout them or anything.
