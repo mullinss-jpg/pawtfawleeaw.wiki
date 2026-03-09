@@ -1,7 +1,21 @@
 ## Overview
-As I have such fabulous talent in the making of websites, what I plan to design is a portfolio which includes all of my many previous works (one). 
+As I have such fabulous talent in the making of websites, I plan on designing many websites that can entertain and teach my end users essential information. So far, I've made an absurd amount of websites already. (one)
 
 ## End Users
-The target audience for my glorious websites are teenagers who are appealed by such creations of mine, potentially even younger kids if it's appropriate for them. To be more specific, any teenagers with desires of learn
+The target audience for my arguably well crafted websites are teenagers to whom such creations of mine appeal, potentially even younger kids if it's appropriate for them. To be more specific, any teenagers with interest in things like for example, newly discovered life forms (make sure you check that one out). My intention is to provide these people with this (truly) essential information while entertaining them at the same time. Assuming you are a human being, you'd understand how crucial entertainment is within our lives, and so is knowledge, therefore my websites can treat my end users excellently (if they find it funny).
 
-## Requirements
+## Requirements & Specifications
+
+### The websites must be very accessible and easy to navigate:
+* Include HREFs in places that make sense
+* Make sure the HREFs actually work
+### The websites can't be really ugly
+* Use colours the right way
+* Pick appealing fonts for text
+### The websites should avoid having anything TOO offensive
+* No use of profanity or slang
+* Don't have jokes about death or "smashing" etc
+* Stay away from topics such as Thring Thring Throng Throng's father
+
+## Implications
+
